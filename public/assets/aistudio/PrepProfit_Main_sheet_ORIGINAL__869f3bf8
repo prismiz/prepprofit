@@ -1,0 +1,35 @@
+,,,,,,
+,  PREPPROFIT  |  MEAL PREP BUSINESS OPERATING SYSTEM,,,,,
+,"  PLAN • PREP • PROFIT  —  Commercial Kitchen Costing, Production & Margin Control",,,,,
+,  KNOW WHAT TO CHARGE.   KNOW WHAT TO BUY.   KNOW WHAT TO PREPARE.   KNOW WHAT YOU ARE MAKING.,,,,,
+,,,,,,
+,1. WHAT PREPPROFIT DOES & RELATIONAL SYSTEM ARCHITECTURE,,,,,
+,"PrepProfit replaces disconnected spreadsheets with a relational operating system. Every ingredient, recipe, and customer order links via unique IDs (ING-###, MEAL-###, ORD-####). Update a supplier pack price once and every meal cost, margin, shopping pack count, and weekly profit forecast updates automatically.",,,,,
+,Tab,,Sheet Name,Operational Role,Relational Key / Link,Cadence
+,2,,COMMAND CENTER,"Executive dashboard: KPIs, production preview, shopping list & charts",Reads CALC ENGINE,Daily / Weekly Owner Review
+,3,,INGREDIENTS,"Raw ingredient catalog, pack sizes, unit costs & manual stock balances",Ingredient ID (ING-###),When supplier prices or stock change
+,4,,MENU & RECIPES,"Menu pricing, packaging/labour costs, portion cost & contribution margin",Meal ID (MEAL-###),When launching or repricing meals
+,5,,RECIPE BUILDER,Multi-ingredient bill of materials scaling batch quantities to single portions,Meal ID + Ingredient ID,When creating or adjusting recipes
+,6,,ORDER REGISTER,"Multi-line customer order ledger (1,000+ rows), payment tracking & status",Order Line ID / Order ID,Daily as customer orders arrive
+,7,,WEEKLY OPERATIONS,"Date-filtered Production Plan, net-of-stock Shopping List & 8-step Checklist",Confirmed Orders in Range,Weekly purchasing & kitchen prep
+,8,,CALC ENGINE,"Hidden formula engine powering aggregations, rankings & chart series",Automated Lookup Layer,Hidden system tab (do not edit)
+,,,,,,
+,2. FIVE-STEP ONBOARDING & WEEKLY OPERATING PROCESS,,,,,
+,STEP 1,Set Up Ingredients & Stock (INGREDIENTS),,,,
+,,"Enter every raw ingredient with a unique ID (ING-001), supplier, purchase pack cost, and pack size expressed in consistent base units (g, ml, or pcs — e.g., 1 kg = 1,000 g; 1 L = 1,000 ml). Never mix incompatible units. Update Stock on Hand manually after physical stock counts; orders do not auto-deduct inventory.",,,,
+,STEP 2,Build Meals & Recipes (MENU & RECIPES + RECIPE BUILDER),,,,
+,,"Create each meal in MENU & RECIPES with a unique Meal ID, batch yield, selling price per portion, packaging cost, direct labour cost, and other direct variable costs. In RECIPE BUILDER, map each Meal ID to its Ingredient IDs and batch quantities. Ingredient cost per portion, total direct variable cost, contribution, and margin compute automatically.",,,,
+,STEP 3,Register Customer Orders (ORDER REGISTER),,,,
+,,"Log each meal line with a unique Order Line ID and shared Order ID, delivery/pickup date, customer code, Meal ID, quantity, optional price override, and amount received. Payment Status updates automatically from Amount Received vs. Balance Due. Only orders marked ""Confirmed"" flow into kitchen production and shopping lists.",,,,
+,STEP 4,Generate Production & Shopping Plan (WEEKLY OPERATIONS),,,,
+,,"Set Start Date and End Date in WEEKLY OPERATIONS. Section A aggregates Confirmed portions by delivery date and meal. Section B aggregates total ingredient demand, subtracts current Stock on Hand (never negative), and rounds up to whole supplier packs. Section C tracks your 8-step weekly execution checklist.",,,,
+,STEP 5,Monitor Margins & Cash Flow (COMMAND CENTER),,,,
+,,"Select any planning week start date in COMMAND CENTER to review Confirmed Orders, Portions to Prepare, Projected Sales, Direct Variable Costs, Estimated Contribution, Contribution Margin, Outstanding Customer Balances, and Estimated Purchasing Expenditure alongside production, shopping, and trend charts.",,,,
+,,,,,,
+,3. FICTIONAL DEMONSTRATION DATA & FINANCIAL DEFINITIONS,,,,,
+,"FICTIONAL SAMPLE DATA NOTICE: All pre-populated records prefixed with [DEMO] (including [DEMO] Chicken Bowl, [DEMO] Chicken Breast, [DEMO] Basmati Rice, [DEMO] Mixed Vegetables, and sample customer orders) are fictional test data designed to demonstrate live calculations. Replace or clear sample rows once verified.",,,,,
+,"FINANCIAL TERMINOLOGY NOTE: PrepProfit measures Contribution (Projected Sales minus Direct Variable Costs: ingredients, packaging, direct kitchen labour, and other direct variable costs). Contribution is NOT net profit because fixed business overheads (kitchen rent, administrative salaries, marketing) are not deducted. Run automated tests only on a duplicate of the untouched demo workbook, never on a live business copy.",,,,,
+,,,,,,
+,4. BUSINESS CURRENCY & DISPLAY SETTINGS,,,,,
+,Business Currency,,USD,"  Amount Preview: USD 1,234.50   |   Unit Cost Preview: USD 0.0300",,
+,Select your business currency before entering financial data. Changing this setting updates currency labels and number formats only. It does not convert existing amounts using exchange rates.,,,,,

@@ -1,0 +1,8 @@
+{
+  "name": "PrepProfit by IzVantage",
+  "description": "A Google Sheets and Google Apps Script meal-prep business management system for ingredient costs, recipe pricing, customer orders, weekly production planning, and shopping requirements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
